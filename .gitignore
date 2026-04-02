@@ -3,3 +3,5 @@ binutils-*/
 gcc-*/
 *.tar.gz
 sysroot/
+fxlibc
+OpenLibm
