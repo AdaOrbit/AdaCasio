@@ -3,3 +3,7 @@ rm -rf build-binutils
 rm -rf sysroot
 rm -rf OpenLibm
 rm -rf fxlibc
+rm -rf binutils-*/
+rm -rf gcc-*/
+rm -rf libfxcg
+rm -rf mkg3a
