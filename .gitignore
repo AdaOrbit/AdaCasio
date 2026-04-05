@@ -5,3 +5,5 @@ gcc-*/
 sysroot/
 fxlibc
 OpenLibm
+libfxcg/
+test
